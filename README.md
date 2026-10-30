@@ -6,7 +6,10 @@ DURA - Dead Unicorn Resurrection Adapter. <br><br>
 Bring all those dead MOTUs with 8-pin mini din connectors back to life! All (most?) of those interfaces speaking the same MOTU serial MIDI dialect, even Opcodes.<br>
 
 Hardware, class compliant multi-cable (x8) USB MIDI adapter for large family of old MOTU MIDI interfaces that become obsolete with elimination of serial mini-din ports on old MACs. Opcodes will come alive with MOTUs as well! (Because Opcodes have MOTU emulation.)
-<br><img width="400" alt="DURA MIDI" src="https://github.com/user-attachments/assets/67851090-fab5-4048-a1de-60eea7536f9c" />
+<br>
+<img height="200" alt="DSC06831" src="https://github.com/user-attachments/assets/0666dd49-cc7f-4566-a520-b3c20ec623bc" />
+<img height="200" alt="DSC06832" src="https://github.com/user-attachments/assets/5148ef79-a272-476a-816e-74bdde69abfb" />
+<img height="200" alt="DURA MIDI" src="https://github.com/user-attachments/assets/67851090-fab5-4048-a1de-60eea7536f9c" />
 
 <br>First draft firmware of mostly fully functional adapter is available (see release).<br>
 You need to make some hardware. Ideally - proper RS422 interface with phy chip. But, I initially was running it with just a bunch of resistors to bring signals to recognizable levels. See Poor Man's schematic. It can be cheap alternatives for those who has limited budget. It can be made for under $5.<br><br>
